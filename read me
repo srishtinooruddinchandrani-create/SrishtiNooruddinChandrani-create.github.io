@@ -1,0 +1,4 @@
+It is a basketball website built by me (a fan of basketball) using Tailwind CSS with many different features like interactive practice drills list where users can add and remove training tasks, a shot counter to track the number of shots the user did, A fan voting system where users can select and vote
+for their favriot players, and a ver responsive navigatin menu. It also includes player cards, a contact form to join a local team ad a toggle for dark mdoe. The design has a nice clean layout and simple user interaction while being functional.
+
+  Formal list:- responsive navigation menu with toggle button, tailwind css utility-based layout, grid-based player card layout, interactive practice task manager (add/remove items), javascript shot counter tracker, fan voting dropdown interaction, responsive form layout with input fields and textarea, dark mode toggle styling, mobile-first responsive design, structured semantic html sections, footer with project attribution.
